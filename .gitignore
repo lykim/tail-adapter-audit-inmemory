@@ -1,0 +1,15 @@
+# Compiled class files
+target/
+
+# IDE
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Maven
+dependency-reduced-pom.xml
